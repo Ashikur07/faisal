@@ -15,4 +15,34 @@ body {
 }
 
 
+@keyframes spin-slow {
+  0% { transform: rotate(0deg) translateX(0px) translateY(0px); }
+  50% { transform: rotate(180deg) translateX(30px) translateY(20px); }
+  100% { transform: rotate(360deg) translateX(0px) translateY(0px); }
+}
+
+@keyframes spin-reverse {
+  0% { transform: rotate(360deg) translateX(0px) translateY(0px); }
+  50% { transform: rotate(180deg) translateX(-40px) translateY(-20px); }
+  100% { transform: rotate(0deg) translateX(0px) translateY(0px); }
+}
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1); opacity: 0.7; }
+  50% { transform: scale(1.2); opacity: 0.9; }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}
+
+.animate-spin-reverse {
+  animation: spin-reverse 20s linear infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 10s ease-in-out infinite;
+}
+
+
 

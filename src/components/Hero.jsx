@@ -54,11 +54,11 @@ export default function Hero() {
       {/* Central Card Container with waving animation */}
       <div className="mb-20 relative z-10 bg-[#242435]/70 border border-[#4a4a6a] rounded-2xl p-8 md:p-12 shadow-xl backdrop-blur-sm max-w-xl mx-4 text-center animate-wave">
         {/* Name with gradient effect */}
-        <h1 className="text-4xl md:text-5xl font-extrabold mb-3">
-          <span className="bg-gradient-to-r from-blue-400 to-purple-400 text-transparent bg-clip-text">
-            Md Faisal Ahammed
-          </span>
-        </h1>
+   <h1 className="text-4xl md:text-5xl font-extrabold mb-3 whitespace-nowrap">
+  <span className="bg-gradient-to-r from-blue-400 to-purple-400 text-transparent bg-clip-text">
+    Md Faisal Ahammed
+  </span>
+</h1>
 
         {/* Title */}
         <p className="text-lg md:text-xl text-gray-300 mb-6">

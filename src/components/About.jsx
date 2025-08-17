@@ -5,7 +5,7 @@ import { GraduationCap, FileText, CalendarDays, MapPin, Download, Eye, Star, Spa
 export default function AboutMe() {
   return (
     // Main container ja puro section-take dhore rakhe
-    <div className="bg-[#1a1a2e] w-full py-20 font-sans text-gray-300">
+    <div className="w-full py-20 font-sans text-gray-300">
       <section id="about" className="max-w-6xl mx-auto px-4">
         
         {/* Section er Header */}

@@ -1,4 +1,3 @@
-import { Expand } from "lucide-react";
 import Contact from "../components/Contact";
 import Experience from "../components/Experience";
 import Navbar from "../components/Navbar";

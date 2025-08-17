@@ -70,7 +70,7 @@ export default function Skill() {
   };
 
   return (
-    <section id="skill" className="relative flex flex-col items-center justify-center min-h-screen bg-[#1a1a2e] text-white font-sans py-20 px-4 overflow-hidden">
+    <section id="skill" className="relative flex flex-col items-center justify-center min-h-screen text-white font-sans py-20 px-4 overflow-hidden">
       
       {/* Technical Skills Header */}
       <div className="relative z-10 text-center mb-16">
