@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  background-color: #1a1a2e;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #1a1a2e;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+
+
