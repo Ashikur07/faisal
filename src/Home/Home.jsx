@@ -7,6 +7,7 @@ import Skill from "../components/Skill";
 import Project from "../components/Project";
 import Footer from "../components/Footer";
 import Achievements from "../components/Achievements";
+import Certificate from "../components/Certificate";
 
 const Home = () => {
     return (
@@ -19,6 +20,7 @@ const Home = () => {
             <Experience />
             <Project />
             <Achievements />
+            <Certificate />
             <Contact />
             <Footer />
         </div>
